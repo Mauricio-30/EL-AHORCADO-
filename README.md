@@ -10,9 +10,9 @@ El objetivo es desarrollar el vocabulario,la ortografìa y la comprensiòn lecto
 Tambien se encuentra subido mis diagramas de flujo que dieron a fluir la idea del mencionado proyecto, incluido la estructura de deciciòn creada en raptor lo pudes revisar.
 # FUNCIONES 
 Al desarrollo de de estre proyecto se utilizo muchas funciones ya conocidas en el mundo de la programacion como es el 
-# def 
+# -def- 
 como una de las pricipales funciones en python que nos facilito desde el principo el desarollo del programa para dar lo mejor al usuario.
-# if - else - return 
+# -if - else - return 
 Funciones que nos ayudaron en dar por terminado a nuestro proyecto.
 # MUCHAS GRACIAS EXITOS QUERIDO LECTOR.
 
